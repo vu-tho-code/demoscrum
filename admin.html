@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Danh sách người đăng ký</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Bỏ qua nội dung</a>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Sự kiện Demo</a>
+      <nav class="nav" aria-label="Điều hướng chính">
+        <a href="index.html">Trang chủ</a>
+        <a href="register.html">Đăng ký</a>
+        <a href="admin.html" aria-current="page">Danh sách</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1>Danh sách người đăng ký</h1>
+    <p class="muted">Dữ liệu lưu bằng <strong>localStorage</strong> (trên máy của bạn).</p>
+
+    <div id="banner-root" aria-live="polite"></div>
+
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="Tìm theo Tên hoặc Email…" aria-label="Tìm kiếm" />
+      
+
+
+
+      <button id="btnClear" class="button danger">Xóa tất cả</button>
+    </div>
+
+    <div class="table-wrapper" role="region" aria-label="Bảng danh sách người đăng ký" tabindex="0">
+      <table class="table">
+        <thead>
+          <tr>
+            <th scope="col">#</th>
+            <th scope="col">Tên</th>
+            <th scope="col">Email</th>
+            <th scope="col">Thời gian</th>
+          </tr>
+        </thead>
+        <tbody id="tbody">
+          <tr class="muted"><td colspan="4">Chưa có dữ liệu.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="muted" id="total"></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Scrum Mini‑Project.</p>
+    </div>
+  </footer>
+
+  <script src="utils.js"></script>
+  <script src="storage.js"></script>
+  <script src="admin.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  
+</body>
+</html>

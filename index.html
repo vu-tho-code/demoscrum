@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sự kiện Demo - Trang chủ</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip to content for a11y -->
+  <a class="skip-link" href="#main">Bỏ qua nội dung</a>
+
+  <!-- Banner thông báo -->
+  <div class="announce" role="note" aria-label="Thông báo sự kiện">
+    <div class="container announce-inner">
+      <span class="pill">NEW</span>
+      <p>Scrum Mini-Project · 21–23/08 · Đại Học Duy Tân— <a href="register.html">Đăng ký ngay</a></p>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Trang chủ Sự kiện Demo">Đăng ký sự kiện</a>
+      <nav class="nav" aria-label="Điều hướng chính">
+        <a href="index.html" aria-current="page">Trang chủ</a>
+        <a href="register.html">Đăng ký</a>
+        <a href="admin.html">Danh sách</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main id="main" class="container">
+    <!-- HERO có hiệu ứng -->
+    <section class="hero hero-animated" aria-labelledby="hero-title" data-animate>
+      <div class="hero-content">
+        <h1 id="hero-title">
+          Hội thảo Frontend Mini
+          <span class="gradient-text">Scrum 3 ngày</span>
+        </h1>
+        <p class="lead">
+          Xây dựng trang đăng ký sự kiện đẹp & mượt. Không cần backend — lưu LocalStorage,
+          có xác nhận và danh sách người đăng ký.
+        </p>
+
+        <ul class="badges">
+          <li><span>🎯 MVP</span></li>
+          <li><span>⚡ No backend</span></li>
+          <li><span>📱 Responsive</span></li>
+          <li><span>♿ A11y</span></li>
+        </ul>
+
+        <div class="cta">
+          <a class="button primary big" href="register.html">Đăng ký ngay</a>
+          <a class="button ghost big" href="admin.html">Xem danh sách</a>
+        </div>
+      </div>
+
+      <!-- Trang trí -->
+      <div class="hero-art" aria-hidden="true">
+        <div class="orb orb-a"></div>
+        <div class="orb orb-b"></div>
+        <div class="orb orb-c"></div>
+        <div class="shine"></div>
+      </div>
+
+      <!-- Gợn sóng phân đoạn -->
+      <svg class="wave" viewBox="0 0 1440 180" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,96L60,96C120,96,240,96,360,101.3C480,107,600,117,720,117.3C840,117,960,107,1080,101.3C1200,96,1320,96,1380,96L1440,96L1440,180L1380,180C1320,180,1200,180,1080,180C960,180,840,180,720,180C600,180,480,180,360,180C240,180,120,180,60,180L0,180Z"></path>
+      </svg>
+    </section>
+
+    <!-- Tính năng -->
+    <section class="features" aria-labelledby="ft-title" data-animate>
+      <h2 id="ft-title">Bạn sẽ làm được gì?</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Trang chủ bắt mắt</h3>
+          <p>Tạo banner, hiệu ứng mượt mà, bố cục hiện đại và dễ đọc.</p>
+        </article>
+        <article class="card">
+          <h3>Form đăng ký</h3>
+          <p>Nhập tên/email, kiểm tra đầu vào, thông báo lỗi thân thiện.</p>
+        </article>
+        <article class="card">
+          <h3>Trang xác nhận</h3>
+          <p>Chuyển hướng sau khi đăng ký, hiển thị thông tin người đăng ký.</p>
+        </article>
+        <article class="card">
+          <h3>Danh sách đăng ký</h3>
+          <p>Hiển thị dữ liệu từ LocalStorage, tìm kiếm nhanh chóng.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Giới thiệu -->
+    <section class="about pretty" aria-labelledby="about-title" data-animate>
+      <h2 id="about-title">Về sự kiện</h2>
+      <p>
+        Mục tiêu: hoàn thiện một <em>release chạy được</em> gồm trang giới thiệu,
+        form đăng ký (Tên, Email), trang xác nhận và danh sách người đăng ký.
+        Dữ liệu lưu bằng <strong>localStorage</strong>, không cần cơ sở dữ liệu.
+      </p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Scrum Mini-Project. Dùng cho mục đích học tập.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script src="home.js"></script>
+</body>
+</html>
